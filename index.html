@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scoot</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #f5f5f5;
+}
+
+.navbar nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #555;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 24px;
+}
+
+/* BUTTON */
+.btn {
+  background: #fcb72b;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+/* HERO */
+.container {
+  height: 500px;
+  background: url(/Bitmap.png) center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  
+}
+/* HERO CONTENT */
+.content {
+  margin-left: 50px;
+  max-width: 400px;
+}
+
+.content h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px;
+  background: #eee;
+}
+
+.feature {
+  text-align: center;
+  width: 200px;
+}
+
+.circle {
+  width: 60px;
+  height: 60px;
+  background: #fcb72b;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  font-size: 24px;
+}
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="navbar">
+    <div class="logo">scoot</div>
+    <nav>
+      <a href="#">About</a>
+      <a href="#">Location</a>
+      <a href="#">Careers</a>
+    </nav>
+    <button class="btn">Get Scootin</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="container">
+    <div class="content">
+      <h1>Scooter sharing made simple</h1>
+      <p>
+        Scoot takes the hassle out of urban mobility. Our bikes are placed in convenient locations in each of our cities.
+      </p>
+      <button class="btn">Get Scootin</button>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="feature">
+      <div class="circle">📍</div>
+      <h3>Locate with app</h3>
+      <p>Use the app to find the nearest scooter to you. We are continuously placing scooters in the areas with most demand, so one should never be too far away. </p>
+    </div>
+
+    <div class="feature">
+      <div class="circle">🛴</div>
+      <h3>Pick your scooter</h3>
+      <p>We show the most important info for the scooters closest to you. So you know how much charge they have left and can see roughly how much it will cost.</p>
+    </div>
+
+    <div class="feature">
+      <div class="circle">⚡</div>
+      <h3>Enjoy the ride</h3>
+      <p>Scan the QR code and the bike will unlock. Retract the cable lock, put on a helmet, and you’re off! Always lock bikes away from walkways and accessibility ramps.</p>
+    </div>
+  </section>
+
+</body>
+</html>
